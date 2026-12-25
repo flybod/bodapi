@@ -1,0 +1,88 @@
+# Bodapi API 接口文档目录
+
+> Bodapi 提供面向应用集成的网页数据 API。本文汇总 Bodapi 发布的接口文档入口，方便按平台与业务场景查找。接口参数、返回字段、调用额度、价格及可用地区请以各接口页面和控制台的最新信息为准。
+
+- 官网：[bodapi.com](https://bodapi.com)
+- API 产品目录：[浏览全部 API](https://bodapi.com/apis)
+- 联系方式：[联系 Bodapi](https://bodapi.com/contact)
+
+## 接口调用提示
+
+请先打开对应接口文档，查看请求参数、示例、计费和使用限制，并在 Bodapi 控制台获取 API Key。官方文档示例使用 `X-Bodapi-Key` 请求头；请将密钥保存在服务端或环境变量中，不要提交真实密钥到仓库。
+
+下面以 Amazon 商品详情接口为例，`YOUR_BODAPI_API_KEY` 仅为占位符：
+
+```bash
+curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?query=B07KLPTNQJ&device=desktop&domain=com&light_request=true' \
+  -H 'X-Bodapi-Key: YOUR_BODAPI_API_KEY'
+```
+
+## 接口目录
+
+### 电商与商品数据
+
+| 接口 | 文档 | 状态说明 |
+| --- | --- | --- |
+| TikTok App Data API | [查看文档](https://bodapi.com/apis/tiktok-app-data) | 商品、评论、搜索及店铺相关接口；请查看页面了解支持范围 |
+| Amazon 商品搜索 API | [查看文档](https://bodapi.com/apis/amazon/v1/api-v1-amazon-search) | Amazon 站内商品搜索 |
+| Amazon 商品详情 API | [查看文档](https://bodapi.com/apis/amazon/v1/api-v2-amazon-product) | 根据商品标识查询商品详情 |
+| Amazon 商品价格 API | [查看文档](https://bodapi.com/apis/amazon/v1/api-v2-amazon-pricing) | Amazon 商品价格相关数据 |
+| Amazon Data Service | [查看文档](https://bodapi.com/apis/amazon-data-service1) | Amazon 数据服务；具体能力以文档为准 |
+| Realtime Amazon Data | [查看文档](https://bodapi.com/apis/realtime-amazon-data) | Amazon 实时数据服务 |
+| eBay 平均成交价 | [查看文档](https://bodapi.com/apis/ebay-average-selling-price/v1/categories) | eBay 商品平均售价相关接口 |
+| Walmart 数据 | [查看文档](https://bodapi.com/apis/walmart-data) | Walmart 数据服务 |
+| AliExpress DataHub | [查看文档](https://bodapi.com/apis/aliexpress-datahub) | AliExpress 数据服务 |
+| Mercari 商品与已售列表搜索 | [查看文档](https://bodapi.com/apis/mercari-data-search-products-and-sold-listings) | 商品搜索及已售列表相关数据 |
+| Coupang 数据抓取 API | [查看文档](https://bodapi.com/apis/best-coupang-scraper) | Coupang 数据服务 |
+| Zalando 数据 API | [查看文档](https://bodapi.com/apis/zalando7) | Zalando 数据服务 |
+
+### 社交媒体与内容平台
+
+| 接口 | 文档 | 状态说明 |
+| --- | --- | --- |
+| TikTok Mobile Video API | [查看文档](https://bodapi.com/apis/tiktok-mobile-video-api) | TikTok 移动端视频相关 API |
+| Instagram Scraper API | [查看文档](https://bodapi.com/apis/instagram-scraper-stable-api/plans) | Instagram 数据服务与套餐信息 |
+| Facebook Scraper API | [查看文档](https://bodapi.com/apis/facebook-scraper-v1) | Facebook 数据服务 |
+| YouTube Media Downloader | [查看文档](https://bodapi.com/apis/youtube-media-downloader) | YouTube 媒体下载相关服务；请先核对其使用条款与适用限制 |
+| Reddit API | [查看文档](https://bodapi.com/apis/reddit3) | Reddit 数据服务 |
+| Twitter API | [查看文档](https://bodapi.com/apis/twitter283) | **暂时不通**（按维护者提供的信息标注；使用前请重新确认） |
+
+### 商务与招聘数据
+
+| 接口 | 文档 | 状态说明 |
+| --- | --- | --- |
+| LinkedIn Data Scraper | [查看文档](https://bodapi.com/apis/linkedin-data-scraper1) | **上游接口失效**（按维护者提供的信息标注；使用前请重新确认） |
+| LinkedIn 邮箱查找 | [查看文档](https://bodapi.com/apis/fresh-linkedin-to-email-finder) | Fresh LinkedIn to Email Finder |
+| Indeed 数据 API | [查看文档](https://bodapi.com/apis/indeed12) | Indeed 招聘与职位数据服务 |
+| Yelp 商家详情 | [查看文档](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) | Yelp 商家详情接口 |
+
+### 旅行与住宿
+
+| 接口 | 文档 | 状态说明 |
+| --- | --- | --- |
+| Tripadvisor 数据 API | [查看文档](https://bodapi.com/apis/tripadvisor34) | Tripadvisor 旅行与地点数据服务 |
+| Airbnb 住宿详情 | [查看文档](https://bodapi.com/apis/airbnb-search/v1/stays-detail) | Airbnb 住宿详情接口 |
+| Expedia 酒店评价摘要 | [查看文档](https://bodapi.com/apis/expedia15/v1/hotel-reviews-summary) | Expedia 酒店评价摘要接口 |
+
+### 房产数据
+
+| 接口 | 文档 | 状态说明 |
+| --- | --- | --- |
+| Zillow 数据 API | [查看文档](https://bodapi.com/apis/zillow191) | Zillow 房产数据服务 |
+| Realtor 房产详情 | [查看文档](https://bodapi.com/apis/realtor-search/v1/properties-detail) | Realtor 房产详情接口 |
+
+## 已下架
+
+以下项目按维护者提供的信息归入下架列表，不计入当前接口目录；旧链接可能仍可访问，但不代表服务仍受支持。
+
+| 接口 | 原文档链接 | 状态 |
+| --- | --- | --- |
+| Temu Scraper（免费 200 次调用） | [打开旧链接](https://bodapi.com/apis/best-temu-scraper-free-200-calls) | 已下架 |
+| Booking.com API | [打开旧链接](https://bodapi.com/apis/booking-com18) | 已下架 |
+| Agoda API | [打开旧链接](https://bodapi.com/apis/agoda12) | 已下架 |
+
+## 说明
+
+- 本仓库是 Bodapi 接口文档的导航索引，不替代各接口页面的参数、响应结构、价格或服务条款。
+- 接口能力、状态和可用范围可能变化；调用前请以 Bodapi 官方页面和控制台为准。本文中的暂不可用、上游失效与下架标记来自维护者提供的信息，不代表实时探测结果。
+- Amazon、TikTok、eBay、Walmart、AliExpress、Mercari、Coupang、Zalando、Instagram、Facebook、YouTube、Reddit、X/Twitter、LinkedIn、Indeed、Yelp、Tripadvisor、Airbnb、Expedia、Zillow 与 Realtor 等名称为其各自权利人的商标或服务标识。本仓库仅用于整理第三方 API 文档链接，不代表与这些平台存在官方关联或背书。
