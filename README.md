@@ -77,7 +77,6 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 
 | 接口 | 原文档链接 | 状态 |
 | --- | --- | --- |
-| Temu Scraper（免费 200 次调用） | [打开旧链接](https://bodapi.com/apis/best-temu-scraper-free-200-calls) | 已下架 |
 | Booking.com API | [打开旧链接](https://bodapi.com/apis/booking-com18) | 已下架 |
 | Agoda API | [打开旧链接](https://bodapi.com/apis/agoda12) | 已下架 |
 
