@@ -85,3 +85,13 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 - 本仓库是 Bodapi 接口文档的导航索引，不替代各接口页面的参数、响应结构、价格或服务条款。
 - 接口能力、状态和可用范围可能变化；调用前请以 Bodapi 官方页面和控制台为准。本文中的暂不可用、上游失效与下架标记来自维护者提供的信息，不代表实时探测结果。
 - Amazon、TikTok、eBay、Walmart、AliExpress、Mercari、Coupang、Zalando、Instagram、Facebook、YouTube、Reddit、X/Twitter、LinkedIn、Indeed、Yelp、Tripadvisor、Airbnb、Expedia、Zillow 与 Realtor 等名称为其各自权利人的商标或服务标识。本仓库仅用于整理第三方 API 文档链接，不代表与这些平台存在官方关联或背书。
+
+## 平台数据 API 搜索关键词
+
+正在搜索以下平台的 API、商品数据、内容数据或第三方数据服务？请先查看上方现有接口目录，或通过 [Bodapi 联系页面](https://bodapi.com/contact) 咨询具体的平台覆盖、字段和可用性。
+
+以下标签用于平台与相关数据需求的搜索发现；**不代表本仓库已发布或当前提供每个平台对应的可调用 API**。实际接口范围请以 Bodapi 官方目录和产品页面为准。
+
+**电商与商品数据：** #淘宝API #天猫API #淘宝商品数据API #天猫商品详情API #抖音电商API #抖音商品数据API #京东API #京东商品数据API #闲鱼API #闲鱼商品数据API #1688API #1688商品数据API #得物API #得物商品数据API #毒API
+
+**短视频、社交与内容平台：** #抖音API #抖音数据API #抖音巨量星图API #巨量星图数据API #快手API #快手数据API #微信公众号API #公众号文章数据API #微信视频号API #视频号数据API #微博API #微博数据API #哔哩哔哩API #B站API #B站视频数据API
