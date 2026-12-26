@@ -30,7 +30,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 | TikTok App Data API | [查看文档](https://bodapi.com/apis/tiktok-app-data) | 商品、评论、搜索及店铺相关接口；请查看页面了解支持范围 |
 | Amazon 商品搜索 API | [当前官方文档](https://bodapi.com/apis/amazon/v1/search) · [原收录页](https://bodapi.com/apis/amazon/v1/api-v1-amazon-search) · [中文指南](docs/zh/amazon-product-search.md) | Amazon 站内商品搜索 |
 | Amazon 商品详情 API | [官方文档](https://bodapi.com/apis/amazon/v1/api-v2-amazon-product) · [中文指南](docs/zh/amazon-product-details.md) | 根据 ASIN 查询商品详情 |
-| Amazon 商品价格 API | [查看文档](https://bodapi.com/apis/amazon/v1/api-v2-amazon-pricing) | Amazon 商品价格相关数据 |
+| Amazon 商品价格 API | [当前官方文档](https://bodapi.com/apis/amazon/v1/pricing) · [原收录页](https://bodapi.com/apis/amazon/v1/api-v2-amazon-pricing) · [中文指南](docs/zh/amazon-product-pricing.md) | Amazon 商品价格相关数据 |
 | Amazon Data Service | [查看文档](https://bodapi.com/apis/amazon-data-service1) | Amazon 数据服务；具体能力以文档为准 |
 | Realtime Amazon Data | [查看文档](https://bodapi.com/apis/realtime-amazon-data) | Amazon 实时数据服务 |
 | eBay 平均成交价 | [查看文档](https://bodapi.com/apis/ebay-average-selling-price/v1/categories) | eBay 商品平均售价相关接口 |
