@@ -58,7 +58,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 | LinkedIn Data Scraper | [查看文档](https://bodapi.com/apis/linkedin-data-scraper1) | **上游接口失效**（按维护者提供的信息标注；使用前请重新确认） |
 | LinkedIn 邮箱查找 | [查看文档](https://bodapi.com/apis/fresh-linkedin-to-email-finder) | Fresh LinkedIn to Email Finder |
 | Indeed 数据 API | [查看文档](https://bodapi.com/apis/indeed12) | Indeed 招聘与职位数据服务 |
-| Yelp 商家详情 | [查看文档](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) | Yelp 商家详情接口 |
+| Yelp 商家详情 API | [当前官方文档](https://bodapi.com/apis/yelp/v1/business-details) · [原收录页](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) · [中文指南](docs/zh/yelp-business-details.md) | Yelp 商家扩展详情接口 |
 
 ### 旅行与住宿
 
