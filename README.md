@@ -33,7 +33,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 | Amazon 商品价格 API | [当前官方文档](https://bodapi.com/apis/amazon/v1/pricing) · [原收录页](https://bodapi.com/apis/amazon/v1/api-v2-amazon-pricing) · [中文指南](docs/zh/amazon-product-pricing.md) | Amazon 商品价格相关数据 |
 | Amazon Data Service | [查看文档](https://bodapi.com/apis/amazon-data-service1) | Amazon 数据服务；具体能力以文档为准 |
 | Realtime Amazon Data | [查看文档](https://bodapi.com/apis/realtime-amazon-data) | Amazon 实时数据服务 |
-| eBay 平均成交价 | [查看文档](https://bodapi.com/apis/ebay-average-selling-price/v1/categories) | eBay 商品平均售价相关接口 |
+| eBay 平均成交价 | [官方 categories 接口](https://bodapi.com/apis/ebay-average-selling-price/v1/categories) · [类目查询中文指南](docs/zh/ebay-category-lookup.md) | eBay 商品平均售价相关接口 |
 | Walmart 数据 | [查看文档](https://bodapi.com/apis/walmart-data) | Walmart 数据服务 |
 | AliExpress DataHub | [查看文档](https://bodapi.com/apis/aliexpress-datahub) | AliExpress 数据服务 |
 | Mercari 商品与已售列表搜索 | [查看文档](https://bodapi.com/apis/mercari-data-search-products-and-sold-listings) | 商品搜索及已售列表相关数据 |

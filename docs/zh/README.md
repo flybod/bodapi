@@ -7,5 +7,6 @@
 | Amazon 商品搜索 API | [按关键词获取搜索结果](amazon-product-search.md) | [当前 Search Products](https://bodapi.com/apis/amazon/v1/search) · [仓库原收录页](https://bodapi.com/apis/amazon/v1/api-v1-amazon-search) |
 | Amazon 商品详情 API | [按 ASIN 获取商品信息](amazon-product-details.md) | [官方接口页](https://bodapi.com/apis/amazon/v1/api-v2-amazon-product) |
 | Amazon 商品价格 API | [按 ASIN 查询价格信息](amazon-product-pricing.md) | [当前 Get Product Pricing](https://bodapi.com/apis/amazon/v1/pricing) · [仓库原收录页](https://bodapi.com/apis/amazon/v1/api-v2-amazon-pricing) |
+| eBay 类目查询 API | [按名称查询 marketplace 类目 ID](ebay-category-lookup.md) | [categories 接口](https://bodapi.com/apis/ebay-average-selling-price/v1/categories) |
 | Yelp 商家详情 API | [按别名获取扩展信息](yelp-business-details.md) | [当前 Get Extended Business Details](https://bodapi.com/apis/yelp/v1/business-details) · [仓库原收录页](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) |
 | Tripadvisor 酒店评论 API | [按地点获取酒店评论](tripadvisor-hotel-reviews.md) | [官方接口页](https://bodapi.com/apis/tripadvisor34) |
