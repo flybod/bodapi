@@ -96,6 +96,36 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 
 以下标签用于平台与相关数据需求的搜索发现；**不代表本仓库已发布或当前提供每个平台对应的可调用 API**。实际接口范围请以 Bodapi 官方目录和产品页面为准。
 
-**电商与商品数据：** #淘宝API #天猫API #淘宝商品数据API #天猫商品详情API #抖音电商API #抖音商品数据API #京东API #京东商品数据API #闲鱼API #闲鱼商品数据API #1688API #1688商品数据API #得物API #得物商品数据API #毒API
+**电商与商品数据**
+- #淘宝API
+- #天猫API
+- #淘宝商品数据API
+- #天猫商品详情API
+- #抖音电商API
+- #抖音商品数据API
+- #京东API
+- #京东商品数据API
+- #闲鱼API
+- #闲鱼商品数据API
+- #1688API
+- #1688商品数据API
+- #得物API
+- #得物商品数据API
+- #毒API
 
-**短视频、社交与内容平台：** #抖音API #抖音数据API #抖音巨量星图API #巨量星图数据API #快手API #快手数据API #微信公众号API #公众号文章数据API #微信视频号API #视频号数据API #微博API #微博数据API #哔哩哔哩API #B站API #B站视频数据API
+**短视频、社交与内容平台**
+- #抖音API
+- #抖音数据API
+- #抖音巨量星图API
+- #巨量星图数据API
+- #快手API
+- #快手数据API
+- #微信公众号API
+- #公众号文章数据API
+- #微信视频号API
+- #视频号数据API
+- #微博API
+- #微博数据API
+- #哔哩哔哩API
+- #B站API
+- #B站视频数据API
