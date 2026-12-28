@@ -11,3 +11,4 @@
 | eBay 已售商品搜索 API | [按关键词和筛选条件搜索成交记录](ebay-sold-listings-search.md) | [search 接口](https://bodapi.com/apis/ebay-average-selling-price/v1/search) |
 | Yelp 商家详情 API | [按别名获取扩展信息](yelp-business-details.md) | [当前 Get Extended Business Details](https://bodapi.com/apis/yelp/v1/business-details) · [仓库原收录页](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) |
 | Tripadvisor 酒店评论 API | [按地点获取酒店评论](tripadvisor-hotel-reviews.md) | [官方接口页](https://bodapi.com/apis/tripadvisor34) |
+| Expedia 酒店评价摘要 API | [查询酒店住客评分与分项分数](expedia-hotel-review-summary.md) | [当前官方接口页](https://bodapi.com/apis/expedia/v1/hotel-reviews-summary) |
