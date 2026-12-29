@@ -72,7 +72,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 
 | 接口 | 文档 | 状态说明 |
 | --- | --- | --- |
-| Zillow 数据 API | [查看文档](https://bodapi.com/apis/zillow191) | Zillow 房产数据服务 |
+| Zillow 数据 API | [当前 Get property details 接口](https://bodapi.com/apis/zillow/v1/property-details) · [中文指南](docs/zh/zillow-property-details.md) · [原收录页](https://bodapi.com/apis/zillow191) | Zillow 房产详情接口（按 `zpid` 查询） |
 | Realtor 房产详情 | [当前 Get Property Detail 接口](https://bodapi.com/apis/realtor/v1/properties-detail) · [中文指南](docs/zh/realtor-property-detail.md) · [原收录页](https://bodapi.com/apis/realtor-search/v1/properties-detail) | Realtor 房产详情接口 |
 
 ## 已下架
