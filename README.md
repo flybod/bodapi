@@ -56,7 +56,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 | 接口 | 文档 | 状态说明 |
 | --- | --- | --- |
 | LinkedIn Data Scraper | [查看文档](https://bodapi.com/apis/linkedin-data-scraper1) | **上游接口失效**（按维护者提供的信息标注；使用前请重新确认） |
-| LinkedIn 邮箱查找 | [查看文档](https://bodapi.com/apis/fresh-linkedin-to-email-finder) | Fresh LinkedIn to Email Finder |
+| LinkedIn 邮箱查找 | [当前 Find Email by LinkedIn URL 接口](https://bodapi.com/apis/linkedin-email-finder/v1/email-finder) · [中文指南](docs/zh/linkedin-email-finder.md) · [当前产品页](https://bodapi.com/apis/linkedin-email-finder) · [原收录页](https://bodapi.com/apis/fresh-linkedin-to-email-finder) | LinkedIn Email Finder API |
 | Indeed 数据 API | [当前 Get Job Details 接口](https://bodapi.com/apis/indeed/v1/job-details) · [中文指南](docs/zh/indeed-job-details.md) · [原收录页](https://bodapi.com/apis/indeed12) | Indeed 职位详情接口（按 `job_id` 查询） |
 | Yelp 商家详情 API | [当前官方文档](https://bodapi.com/apis/yelp/v1/business-details) · [原收录页](https://bodapi.com/apis/yelp-scraper1/v1/api-business-details) · [中文指南](docs/zh/yelp-business-details.md) | Yelp 商家扩展详情接口 |
 
