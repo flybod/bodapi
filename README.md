@@ -64,7 +64,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 
 | 接口 | 文档 | 状态说明 |
 | --- | --- | --- |
-| Tripadvisor 数据 API | [查看官方文档](https://bodapi.com/apis/tripadvisor34) · [酒店评论中文指南](docs/zh/tripadvisor-hotel-reviews.md) | Tripadvisor 旅行与地点数据服务；中文指南覆盖酒店评论接口 |
+| Tripadvisor 数据 API | [当前 Search Places 接口](https://bodapi.com/apis/tripadvisor/v1/search) · [地点搜索中文指南](docs/zh/tripadvisor-search-places.md) · [酒店评论中文指南](docs/zh/tripadvisor-hotel-reviews.md) · [当前产品页](https://bodapi.com/apis/tripadvisor) · [原收录页](https://bodapi.com/apis/tripadvisor34) | Tripadvisor 旅行与地点数据服务 |
 | Airbnb 住宿详情 | [当前官方文档](https://bodapi.com/apis/airbnb/v1/stays-detail) · [中文指南](docs/zh/airbnb-stay-detail.md) | Airbnb 住宿详情接口 |
 | Expedia 酒店评价摘要 | [当前官方文档](https://bodapi.com/apis/expedia/v1/hotel-reviews-summary) · [中文指南](docs/zh/expedia-hotel-review-summary.md) | Expedia 酒店住客评价汇总 |
 

@@ -16,6 +16,7 @@
 | Reddit 用户统计 API | [按用户名查询 Karma](reddit-user-stats.md) | [Get User Stats & Karma](https://bodapi.com/apis/reddit/v1/user-stats) · [Reddit Posts, Comments & Search API 产品页](https://bodapi.com/apis/reddit) · [仓库原收录页](https://bodapi.com/apis/reddit3) |
 | Realtor 房产详情 API | [查询单条房源详情](realtor-property-detail.md) | [Get Property Detail](https://bodapi.com/apis/realtor/v1/properties-detail) · [Realtor 产品页](https://bodapi.com/apis/realtor) · [仓库原收录页](https://bodapi.com/apis/realtor-search/v1/properties-detail) |
 | Zillow 房产详情 API | [按 `zpid` 查询房产详情](zillow-property-details.md) | [Get property details](https://bodapi.com/apis/zillow/v1/property-details) · [Zillow 产品页](https://bodapi.com/apis/zillow) · [仓库原收录页](https://bodapi.com/apis/zillow191) |
+| Tripadvisor 地点搜索 API | [按关键词查找地点](tripadvisor-search-places.md) | [Search Places 接口页](https://bodapi.com/apis/tripadvisor/v1/search) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) · [原收录页](https://bodapi.com/apis/tripadvisor34) |
 | Tripadvisor 酒店评论 API | [按地点获取酒店评论](tripadvisor-hotel-reviews.md) | [官方接口页](https://bodapi.com/apis/tripadvisor34) |
 | Airbnb 住宿详情 API | [查询单个住宿房源信息](airbnb-stay-detail.md) | [当前官方接口页](https://bodapi.com/apis/airbnb/v1/stays-detail) |
 | Expedia 酒店评价摘要 API | [查询酒店住客评分与分项分数](expedia-hotel-review-summary.md) | [当前官方接口页](https://bodapi.com/apis/expedia/v1/hotel-reviews-summary) |
