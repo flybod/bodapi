@@ -48,7 +48,7 @@ curl -X GET 'https://gateway.bodapi.com/api/amazon/v1/api-v2-amazon-product?quer
 | Instagram Scraper API | [当前 Get User Profile 接口](https://bodapi.com/apis/instagram-scraper54/v1/api-instagram-user) · [中文指南](docs/zh/instagram-user-profile.md) · [当前产品页](https://bodapi.com/apis/instagram-scraper54) · [原套餐页](https://bodapi.com/apis/instagram-scraper-stable-api/plans) | Instagram 公开用户资料接口 |
 | Facebook Scraper API | [查看文档](https://bodapi.com/apis/facebook-scraper-v1) | Facebook 数据服务 |
 | YouTube Media Downloader | [查看文档](https://bodapi.com/apis/youtube-media-downloader) | YouTube 媒体下载相关服务；请先核对其使用条款与适用限制 |
-| Reddit API | [查看文档](https://bodapi.com/apis/reddit3) | Reddit 数据服务 |
+| Reddit API | [当前 Get User Stats & Karma 接口](https://bodapi.com/apis/reddit/v1/user-stats) · [中文指南](docs/zh/reddit-user-stats.md) · [当前产品页](https://bodapi.com/apis/reddit) · [原收录页](https://bodapi.com/apis/reddit3) | Reddit 用户公开统计与 Karma 接口 |
 | Twitter API | [查看文档](https://bodapi.com/apis/twitter283) | **暂时不通**（按维护者提供的信息标注；使用前请重新确认） |
 
 ### 商务与招聘数据
