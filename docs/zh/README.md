@@ -18,6 +18,7 @@
 | Zillow 房产详情 API | [按 `zpid` 查询房产详情](zillow-property-details.md) | [Get property details](https://bodapi.com/apis/zillow/v1/property-details) · [Zillow 产品页](https://bodapi.com/apis/zillow) · [仓库原收录页](https://bodapi.com/apis/zillow191) |
 | Tripadvisor 地点搜索 API | [按关键词查找地点](tripadvisor-search-places.md) | [Search Places 接口页](https://bodapi.com/apis/tripadvisor/v1/search) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) · [原收录页](https://bodapi.com/apis/tripadvisor34) |
 | Tripadvisor 酒店搜索 API | [按目的地筛选酒店](tripadvisor-search-hotels.md) | [Search Hotels 接口页](https://bodapi.com/apis/tripadvisor/v1/hotels) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) |
+| Tripadvisor 附近酒店搜索 API | [按兴趣点查找周边酒店](tripadvisor-search-nearby-hotels.md) | [Search Nearby Hotels 接口页](https://bodapi.com/apis/tripadvisor/v1/hotels-nearby) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) |
 | Tripadvisor 餐厅搜索 API | [按目的地筛选餐厅](tripadvisor-search-restaurants.md) | [Search Restaurants 接口页](https://bodapi.com/apis/tripadvisor/v1/restaurants) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) |
 | Tripadvisor 餐厅详情 API | [按地点 ID 获取餐厅资料](tripadvisor-restaurant-details.md) | [Get Restaurant Detail 接口页](https://bodapi.com/apis/tripadvisor/v1/restaurants-detail) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) |
 | Tripadvisor 地点详情 API | [按类别和 ID 查询地点资料](tripadvisor-place-details.md) | [Get Place Details 接口页](https://bodapi.com/apis/tripadvisor/v1/places-details) · [Tripadvisor 产品页](https://bodapi.com/apis/tripadvisor) |
